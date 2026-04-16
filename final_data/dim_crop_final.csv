@@ -1,0 +1,162 @@
+crop_id,crop_code_cpc,id_category,name_crop
+1,1929.07,3,"Abaca, manila hemp, raw"
+2,1929.06,3,"Agave fibres, raw, n.e.c."
+3,1371.0,4,"Almonds, in shell"
+4,1654.0,7,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw"
+5,1341.0,2,Apples
+6,1343.0,2,Apricots
+7,1379.01,4,Areca nuts
+8,1216.0,8,Artichokes
+9,1211.0,8,Asparagus
+10,1311.0,2,Avocados
+11,1708.0,5,"Bambara beans, dry"
+12,1312.0,2,Bananas
+13,115.0,1,Barley
+14,1701.0,5,"Beans, dry"
+15,1355.01,2,Blueberries
+16,1377.0,4,"Brazil nuts, in shell"
+17,1702.0,5,"Broad beans and horse beans, dry"
+18,1243.0,8,"Broad beans and horse beans, green"
+19,1192.0,1,Buckwheat
+20,1212.0,8,Cabbages
+21,1195.0,1,Canary seed
+22,1229.0,2,Cantaloupes and other melons
+23,1251.0,8,Carrots and turnips
+24,1372.0,4,"Cashew nuts, in shell"
+25,1359.02,2,Cashewapple
+26,1219.01,8,Cassava leaves
+27,1520.01,6,"Cassava, fresh"
+28,1447.0,4,Castor oil seeds
+29,1213.0,8,Cauliflowers and broccoli
+30,1199.9,1,Cereals n.e.c.
+31,1344.02,2,Cherries
+32,1373.0,4,"Chestnuts, in shell"
+33,1703.0,5,"Chick peas, dry"
+34,1691.0,6,Chicory roots
+35,1652.0,7,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw"
+36,1231.0,8,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)"
+37,1655.0,7,"Cinnamon and cinnamon-tree flowers, raw"
+38,1656.0,7,"Cloves (whole stems), raw"
+39,1640.0,7,Cocoa beans
+40,1460.0,4,"Coconuts, in shell"
+41,1610.0,7,"Coffee, green"
+42,1929.08,3,"Coir, raw"
+43,1706.0,5,"Cow peas, dry"
+44,1355.02,2,Cranberries
+45,1232.0,8,Cucumbers and gherkins
+46,1351.01,2,Currants
+47,1314.0,2,Dates
+48,1599.1,6,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh"
+49,1233.0,8,Eggplants (aubergines)
+50,1315.0,2,Figs
+51,1929.01,3,"Flax, raw or retted"
+52,1193.0,1,Fonio
+53,1657.0,7,"Ginger, raw"
+54,1351.02,2,Gooseberries
+55,1330.0,2,Grapes
+56,1290.01,8,Green corn (maize)
+57,1252.0,8,Green garlic
+58,142.0,4,"Groundnuts, excluding shelled"
+59,1374.0,4,"Hazelnuts, in shell"
+60,1449.02,4,Hempseed
+61,1659.0,3,Hop cones
+62,1499.03,4,Jojoba seeds
+63,1922.01,3,"Jute, raw or retted"
+64,1499.05,3,Kapok fruit
+65,1499.01,4,Karite nuts (sheanuts)
+66,1922.02,3,"Kenaf, and other textile bast fibres, raw or retted"
+67,1352.0,2,Kiwi fruit
+68,1379.02,7,Kola nuts
+69,1254.0,8,Leeks and other alliaceous vegetables
+70,1322.0,2,Lemons and limes
+71,1704.0,5,"Lentils, dry"
+72,1214.0,8,Lettuce and chicory
+73,1441.0,4,Linseed
+74,1356.0,5,Locust beans (carobs)
+75,1709.02,5,Lupins
+76,112.0,1,Maize (corn)
+77,1316.0,2,"Mangoes, guavas and mangosteens"
+78,1630.0,7,Maté leaves
+79,1449.01,4,Melonseed
+80,118.0,1,Millet
+81,1199.02,1,Mixed grain
+82,1270.0,8,Mushrooms and truffles
+83,1442.0,7,Mustard seed
+84,1950.01,3,Natural rubber in primary forms
+85,1653.0,7,"Nutmeg, mace, cardamoms, raw"
+86,117.0,1,Oats
+87,1491.01,3,Oil palm fruit
+88,1239.01,8,Okra
+89,1450.0,2,Olives
+90,1253.02,8,"Onions and shallots, dry (excluding dehydrated)"
+91,1253.01,8,"Onions and shallots, green"
+92,1323.0,2,Oranges
+93,1241.9,8,"Other beans, green"
+94,1355.9,2,Other berries and fruits of the genus vaccinium n.e.c.
+95,1329.0,2,"Other citrus fruit, n.e.c."
+96,1929.9,3,"Other fibre crops, raw, n.e.c."
+97,1359.9,2,"Other fruits, n.e.c."
+98,1379.9,4,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c."
+99,1449.9,4,"Other oil seeds, n.e.c."
+100,1349.1,2,Other pome fruits
+101,1709.9,5,Other pulses n.e.c.
+102,1699.0,7,"Other stimulant, spice and aromatic crops, n.e.c."
+103,1349.2,2,Other stone fruits
+104,1809.0,3,Other sugar crops n.e.c.
+105,1319.0,2,"Other tropical fruits, n.e.c."
+106,1290.9,8,"Other vegetables, fresh n.e.c."
+107,1317.0,2,Papayas
+108,1345.0,2,Peaches and nectarines
+109,1342.01,2,Pears
+110,1705.0,5,"Peas, dry"
+111,1242.0,8,"Peas, green"
+112,1651.0,7,"Pepper (Piper spp.), raw"
+113,1930.01,7,"Peppermint, spearmint"
+114,1359.01,2,Persimmons
+115,1707.0,5,"Pigeon peas, dry"
+116,1318.0,2,Pineapples
+117,1375.0,4,"Pistachios, in shell"
+118,1313.0,2,Plantains and cooking bananas
+119,1346.0,2,Plums and sloes
+120,1321.0,2,Pomelos and grapefruits
+121,1448.0,4,Poppy seed
+122,1510.0,6,Potatoes
+123,1235.0,8,"Pumpkins, squash and gourds"
+124,1930.02,3,"Pyrethrum, dried flowers"
+125,1342.02,2,Quinces
+126,1194.0,1,Quinoa
+127,1929.04,3,"Ramie, raw or retted"
+128,1443.0,4,Rape or colza seed
+129,1353.01,2,Raspberries
+130,113.0,1,Rice
+131,116.0,1,Rye
+132,1446.0,4,Safflower seed
+133,1921.01,3,"Seed cotton, unginned"
+134,1444.0,4,Sesame seed
+135,1929.05,3,"Sisal, raw"
+136,114.0,1,Sorghum
+137,1344.01,2,Sour cherries
+138,141.0,5,Soya beans
+139,1215.0,8,Spinach
+140,1354.0,2,Strawberries
+141,1241.01,8,String beans
+142,1801.0,3,Sugar beet
+143,1802.0,3,Sugar cane
+144,1445.0,4,Sunflower seed
+145,1530.0,6,Sweet potatoes
+146,1499.04,4,Tallowtree seeds
+147,1324.0,2,"Tangerines, mandarins, clementines"
+148,1550.0,6,Taro
+149,1620.0,7,Tea leaves
+150,1234.0,8,Tomatoes
+151,1191.0,1,Triticale
+152,1929.02,3,"True hemp, raw or retted"
+153,1499.02,4,Tung nuts
+154,1970.0,3,Unmanufactured tobacco
+155,1658.0,7,"Vanilla, raw"
+156,1709.01,5,Vetches
+157,1376.0,4,"Walnuts, in shell"
+158,1221.0,2,Watermelons
+159,111.0,1,Wheat
+160,1540.0,6,Yams
+161,1591.0,6,Yautia
